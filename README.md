@@ -48,7 +48,7 @@
 > **Built in native Rust for near-zero overhead.** Unlike heavy Electron or web-based desktop tools that eat hundreds of megabytes of RAM, **Aura** runs natively on Windows APIs with an ultra-low memory footprint—keeping your system fast, responsive, and cool.
 
 <div align="center">
-  <img src="./assets/task-manager.png" alt="Aura Task Manager Low RAM Usage" width="760" />
+  <img src="./assets/task-manager.jpg" alt="Aura Task Manager Low RAM Usage" width="760" />
   <br />
   <sub><strong>Native Rust • Minimal RAM Footprint • Zero Bloat</strong></sub>
 </div>
