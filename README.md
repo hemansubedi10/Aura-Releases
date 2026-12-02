@@ -22,6 +22,13 @@
     <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-334155?style=for-the-badge" alt="All Rights Reserved" />
   </p>
 
+  <!-- Animated Clickable Download Button -->
+  <p>
+    <a href="https://github.com/hemansubedi10/Aura-Releases/releases/latest">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=800&color=FFFFFF&background=7C3AED&center=true&vCenter=true&repeat=true&width=420&height=54&lines=%E2%AC%87%EF%B8%8F+Download+Aura+for+Windows;%F0%9F%9A%80+One-Click+Install+aura.exe" alt="Download Aura for Windows" />
+    </a>
+  </p>
+
   <!-- Quick Action Links -->
   <p>
     <a href="https://github.com/hemansubedi10/Aura-Releases/releases/latest"><strong>⬇️ Download Latest Release</strong></a>
