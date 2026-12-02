@@ -24,7 +24,7 @@
 
   <!-- Quick Action Links -->
   <p>
-    <a href="https://github.com/hemansubedi10/Aura-Releases/releases/latest"><strong>⬇️ Download Latest (aura.exe)</strong></a>
+    <a href="https://github.com/hemansubedi10/Aura-Releases/releases/latest/download/aura.exe"><strong>⬇️ Download Latest (aura.exe)</strong></a>
     &nbsp;·&nbsp;
     <a href="#-features"><strong>✨ Features</strong></a>
     &nbsp;·&nbsp;
@@ -87,9 +87,8 @@
 
 ## 📦 Installation
 
-1. Go to the [**Latest Release**](https://github.com/hemansubedi10/Aura-Releases/releases/latest).
-2. Download **`aura.exe`**.
-3. Run `aura.exe` on **Windows 10 (22H2 x64)** or **Windows 11 (x64)**.
+1. Click [**Download `aura.exe`**](https://github.com/hemansubedi10/Aura-Releases/releases/latest/download/aura.exe) (or visit the [**Releases page**](https://github.com/hemansubedi10/Aura-Releases/releases/latest)).
+2. Run `aura.exe` on **Windows 10 (22H2 x64)** or **Windows 11 (x64)**.
 
 > **Note:** This repository hosts official compiled releases of Aura. The source code is proprietary and maintained privately.
 
