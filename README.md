@@ -43,6 +43,18 @@
 
 ---
 
+## ⚡ Ultra-Lightweight Performance — Our #1 Feature
+
+> **Built in native Rust for near-zero overhead.** Unlike heavy Electron or web-based desktop tools that eat hundreds of megabytes of RAM, **Aura** runs natively on Windows APIs with an ultra-low memory footprint—keeping your system fast, responsive, and cool.
+
+<div align="center">
+  <img src="./assets/task-manager.png" alt="Aura Task Manager Low RAM Usage" width="760" />
+  <br />
+  <sub><strong>Native Rust • Minimal RAM Footprint • Zero Bloat</strong></sub>
+</div>
+
+---
+
 ## ✨ What is Aura?
 
 **Aura** is a native Windows desktop customization layer written in **Rust**. Inspired by the fluidity and elegance of macOS, it brings an interactive **Dock**, **Dynamic Island**, **Menu Bar**, **Spotlight Search**, and **Desktop Widgets** directly to Windows 10 & 11—without replacing Windows itself.
